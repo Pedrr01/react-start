@@ -1,0 +1,43 @@
+.secao-de-projetos ul{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    list-style: none;
+    padding: 0;
+}
+
+.secao-de-projetos h1{
+    display: inline;
+    border-bottom: 3px solid #4ADE80;
+}
+
+.projetos{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 400px; 
+}
+
+.lista-de-projetos a{
+    margin-top: 30px;
+    align-self: flex-start;
+    padding-left: 10px;
+}
+
+.lista-de-projetos img{
+    width: 100%;
+    border-radius: 12px;
+}
+
+.lista-de-projetos a{
+    list-style-type: none;
+    text-decoration: none;
+    color: #1F2937;
+    transition: all 0.3s ease;
+    font-weight: 700;
+}
+
+.lista-de-projetos a:hover{
+    color: #4B5563;
+} 

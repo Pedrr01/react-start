@@ -1,0 +1,53 @@
+.header{
+    background-color: #4ADE80;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-radius: 15px;
+    flex-wrap: wrap;
+    width: 90%;
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 15px 30px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.header h1{
+    font-family: 'Montserrat', sans-serif;
+    color: #1F2937;
+}
+
+.links{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    list-style-type: none;
+}
+
+.links a{
+    text-decoration: none;
+    color: #1F2937;
+    transition: all 0.3s ease;
+    font-weight: 700;
+}
+
+.links a:hover{
+    color: #4B5563;
+    transform: scale(1.1);
+    border-bottom: 0.5px solid #4B5563;
+}
+
+@media (max-width: 600px){
+
+    .header{
+        flex-direction: column; 
+        text-align: center;
+    }
+
+    .links{
+        flex-direction: column; 
+        align-items: center;    
+        margin-top: 10px;
+    }
+
+}
